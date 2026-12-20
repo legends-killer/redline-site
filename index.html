@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Redline — BMW 原厂屏 F1 赛车仪表、漂移分析与加速计时</title>
+<meta name="description" content="Redline 为 BMW 原厂车机带来 F1 换挡灯赛车仪表、专业漂移分析、0-100 加速计时与 20+ 项实时动力数据。零拆机、零外挂、原厂旋钮直控，支持 ENET 远程无损开通与手套箱 U 盘自助升级。">
+<meta name="keywords" content="Redline,Redline Flash,BMW原厂屏仪表,宝马CIC赛车仪表,F1换挡灯,漂移分析,0-100加速计时,宝马E系CIC,NBT EVO,ENET远程开通,原厂车机性能扩展">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#111215">
+<link rel="canonical" href="https://redlineflash.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://redlineflash.com/">
+<link rel="alternate" hreflang="en" href="https://redlineflash.com/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://redlineflash.com/">
+<meta property="og:site_name" content="Redline">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Redline — 给原厂屏装进赛道灵魂">
+<meta property="og:description" content="不换屏、不拆车、不接外挂。F1 换挡灯赛表、专业漂移分析、0-100 加速计时与实时功率扭矩双表，直接融进 BMW 原厂车机。">
+<meta property="og:url" content="https://redlineflash.com/">
+<meta property="og:image" content="https://redlineflash.com/media/race_run.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="480">
+<meta property="og:image:alt" content="Redline BMW 原厂屏 F1 赛车仪表实机画面">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Redline — OEM Motorsport Telemetry &amp; Shift-Light Dash for BMW">
+<meta name="twitter:description" content="No aftermarket screen, no teardown, no dongle. Bring F1 shift-light telemetry, GPS-free drift analysis, and 0–100 timing straight into your OEM BMW display.">
+<meta name="twitter:image" content="https://redlineflash.com/media/race_run.webp">
+<meta name="twitter:image:alt" content="Redline F1 Race Display running natively on a BMW OEM screen">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="media/race_run.webp" fetchpriority="high">
+<link rel="stylesheet" href="site.css?v=8">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://redlineflash.com/#organization",
+      "name": "Redline",
+      "url": "https://redlineflash.com/",
+      "logo": "https://redlineflash.com/favicon.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://redlineflash.com/#website",
+      "url": "https://redlineflash.com/",
+      "name": "Redline",
+      "inLanguage": ["zh-CN", "en"],
+      "publisher": { "@id": "https://redlineflash.com/#organization" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://redlineflash.com/#software",
+      "name": "Redline",
+      "alternateName": "Redline Flash",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "BMW OEM Infotainment (E-Series CIC, F/G-Series NBT EVO)",
+      "softwareVersion": "1.5.0",
+      "url": "https://redlineflash.com/",
+      "image": "https://redlineflash.com/media/race_run.webp",
+      "screenshot": [
+        "https://redlineflash.com/media/race_run.webp",
+        "https://redlineflash.com/media/race_power.webp",
+        "https://redlineflash.com/media/drift_live.webp",
+        "https://redlineflash.com/media/accel_done.webp"
+      ],
+      "description": "不换屏、不拆车、不接外挂。将 F1 换挡灯赛表、实时功率扭矩运动双表、无 GPS 专业漂移分析、0-100/0-400m 加速计时与 20+ 项原车实时数据直接装进 BMW 原厂车机。",
+      "featureList": [
+        "40 段 F1 换挡灯与 Kickdown 爆闪",
+        "实时功率与扭矩运动双表（含峰值保持指针）",
+        "9 格赛表车内旋钮自由定制",
+        "无 GPS 侧滑角解算与 5 星漂移评分",
+        "0-100 / 0-400m / 60-160 16 项加速计时",
+        "Sport 模式自动唤起与倒车影像瞬时让位",
+        "中英双语一键切换与手套箱 U 盘自助升级"
+      ],
+      "publisher": { "@id": "https://redlineflash.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://redlineflash.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "需要拆车或者买额外的盒子吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要拆车，也不需要车上常插任何 OBD 盒子。开通时只要准备一根普通的宝马 ENET 线和一台 Windows 或 Mac 电脑，10 分钟远程搞定后拔线就能直接用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "车上装了 CarPlay 盒子，会有冲突吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "完全兼容，而且专门针对 CarPlay 车主做了按键优化：短按 MENU 正常回宝马主菜单，长按 MENU 切 CarPlay 不会误退赛表，切回原车画面时仪表依然稳稳在屏上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "需要去修理厂用电脑先刷隐藏吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。原车配置备份、权限开通以及关闭开机免责提示，全部通过同一根 ENET 线一站式远程完成，无需额外诊断设备，且完整保留您的原车备份随时可还原。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持中文界面吗？以后能自己切回英文吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持。车机端内置精调高对比度中英双语界面，在车内系统设置里随时一键切换中文 / English，重启自动记住。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "刷过一阶 / 二阶特调，功率和扭矩表也能准确匹配吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "完全支持。系统内置全系原厂发动机动力标定库，同时支持在系统设置中手动设定您的最大功率与最大扭矩（支持 hp / kW 一键切换），表头量程与峰值游标会自动同步扩展并断电记忆。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持 F 系 / G 系的 NBT 或 NBT EVO 主机吗？老款 CCC 呢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "目前正式开放交付的是 BMW E 系 CIC-High 主机；F / G 系 NBT EVO（ID5/ID6）已转入统一多主机架构开发中，随后跟进 F 系 NBT（ID4）。老款 CCC 主机不含 ENET 接口，不支持纯软件方案。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "以后推出新版本怎么升级？每次都要重新插线吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不用。从 v1.5.0 起支持手套箱 U 盘自助升级，插到副驾驶手套箱 USB 口几秒即可自动弹窗升级，保留您的全部个人设置、历史记录与正版授权。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "以后卖车或不想用了，能恢复纯原厂吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。随时支持一键临时停用，或彻底卸载并恢复原车出厂配置，不留任何痕迹。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ==================== BAND 1: HERO (DARK CARBON COCKPIT) ==================== -->
+<section class="band-signal">
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <i style="background:#00D65B"></i>
+          <i style="background:#DF571F"></i>
+          <i style="background:#A54BFF"></i>
+          <i style="background:#FF141E"></i>
+        </span>
+        <span>REDLINE</span>
+        <span class="brand-ver">v1.5.1</span>
+      </a>
+      <nav class="nav-links">
+        <a class="nav-a" href="#modules" data-zh="核心亮点" data-en="Features">核心亮点</a>
+        <a class="nav-a" href="#playground" data-zh="在线体验" data-en="Live Demo">在线体验</a>
+        <a class="nav-a" href="#compat" data-zh="支持车型" data-en="Vehicles">支持车型</a>
+        <a class="nav-a" href="#changelog" data-zh="更新日志" data-en="Changelog">更新日志</a>
+        <a class="nav-a" href="#check" data-zh="权益查询" data-en="License">权益查询</a>
+        <a class="nav-a" href="activate.html" data-zh="激活 / 登录" data-en="Activate">激活 / 登录</a>
+        <a class="nav-a" href="#faq" data-zh="常见问题" data-en="FAQ">常见问题</a>
+        <a class="nav-a" href="#order" data-zh="立即预约" data-en="Order">立即预约</a>
+        <button id="langBtn" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow" data-zh="原厂车机性能扩展 · 零拆机 · 零外挂" data-en="OEM PERFORMANCE EXTENSIONS · ZERO HARDWARE">原厂车机性能扩展 · 零拆机 · 零外挂</div>
+        <h1 class="display display-hero" data-html="1"
+            data-zh="原厂屏，<br>装进<mark>赛道灵魂</mark>。"
+            data-en="OEM screen.<br>Built for <mark>redline</mark>.">
+          原厂屏，<br>装进<mark>赛道灵魂</mark>。
+        </h1>
+        <p class="lead"
+           data-zh="不换中控屏、不拆原车件、不插外挂盒子。把 F1 换挡灯赛表、专业漂移分析、0-100 加速计时与 20 项原车核心数据直接装进原厂车机——开机即现，原车旋钮丝滑直控。"
+           data-en="No aftermarket screen, no teardown, no dongle. Bring F1 shift-light telemetry, pro drift analytics, 0–100 timing, and 20 live factory metrics straight into your OEM display.">
+          不换中控屏、不拆原车件、不插外挂盒子。把 F1 换挡灯赛表、专业漂移分析、0-100 加速计时与 20 项原车核心数据直接装进原厂车机——开机即现，原车旋钮丝滑直控。
+        </p>
+        <div class="actions">
+          <a href="#order" class="btn btn-ink" data-track="hero_order_btn" data-zh="闲鱼预约开通 →" data-en="Order on Xianyu →">闲鱼预约开通 →</a>
+          <a href="#playground" class="btn btn-outline" data-track="hero_demo_btn" data-zh="在线体验赛表 ↓" data-en="Live demo ↓">在线体验赛表 ↓</a>
+        </div>
+        <div class="hero-meta">
+          <a class="hero-qr" href="https://p.goofish.com/p/Q9HnhyRs" target="_blank" rel="noopener" data-track="hero_xianyu_qr">
+            <span class="hero-qr-img"><img src="media/xianyu-qr.svg" alt="Redline 闲鱼扫码预约" width="72" height="72"></span>
+            <span class="hero-qr-info">
+              <span class="hero-qr-title"><span class="hero-qr-tag">闲鱼</span><span data-zh="扫码预约 · 拍前免费体检" data-en="Scan to book · Free pre-check">扫码预约 · 拍前免费体检</span></span>
+              <span class="hero-qr-url">p.goofish.com/p/Q9HnhyRs ↗</span>
+              <span class="hero-qr-sub" data-zh="现已开放 BMW E 系 CIC · F/G 系 NBT EVO 适配开发中" data-en="Available for BMW E-Series CIC · F/G NBT EVO in development">现已开放 BMW E 系 CIC · F/G 系 NBT EVO 适配开发中</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="float-badges">
+          <span class="float-badge tilt-l">0–8400 RPM</span>
+          <span class="float-badge dark tilt-r" data-zh="原厂直出" data-en="OEM Native">原厂直出</span>
+          <span class="float-badge tilt-l" data-zh="中英一键切换" data-en="CN / EN Switch">中英一键切换</span>
+        </div>
+        <div class="cic-bezel">
+          <div class="cic-bezel-top">
+            <span class="cic-dots"><i class="on"></i><i></i><i></i></span>
+            <span>REDLINE · RACE DISPLAY</span>
+            <span>LIVE TELEMETRY</span>
+          </div>
+          <div class="cic-screen">
+            <img src="media/race_run.webp" alt="Redline F1 赛车仪表实机画面" width="1280" height="480" fetchpriority="high" decoding="async">
+          </div>
+        </div>
+        <div class="hero-caption">
+          <span data-zh="实机界面直出 · 40 段 F1 换挡灯 + 实时动力数据" data-en="Real screen capture · 40-LED shift bar + live powertrain telemetry">实机界面直出 · 40 段 F1 换挡灯 + 实时动力数据</span>
+          <span data-zh="开机自动直达" data-en="AUTO LAUNCH">开机自动直达</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust-bar">
+      <div class="trust-item"><span class="trust-dot"></span><span data-zh="原厂「车辆信息」菜单无缝融合" data-en="Seamless OEM menu integration">原厂「车辆信息」菜单无缝融合</span></div>
+      <div class="trust-item"><span class="trust-dot"></span><span data-zh="挂倒挡瞬时让位，零干扰倒车影像" data-en="Instant reverse-gear yield for PDC/cam">挂倒挡瞬时让位，零干扰倒车影像</span></div>
+      <div class="trust-item"><span class="trust-dot"></span><span data-zh="深度兼容 CarPlay 盒子，切换不误退" data-en="Seamless CarPlay box compatibility">深度兼容 CarPlay 盒子，切换不误退</span></div>
+      <div class="trust-item"><span class="trust-dot"></span><span data-zh="全程无损开通，随时一键恢复原厂" data-en="100% non-destructive & reversible">全程无损开通，随时一键恢复原厂</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BAND 2: FOUR CORE MODULES (WARM PAPER) ==================== -->
+<section id="modules" class="band-paper">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-zh="四大核心体验" data-en="FOUR CORE MODULES">四大核心体验</div>
+      <h2 class="display display-sec" data-html="1"
+          data-zh="上车即燃。<mark>每一屏都有情绪价值</mark>。"
+          data-en="Start the engine. <mark>Every drive feels sharper</mark>.">
+        上车即燃。<mark>每一屏都有情绪价值</mark>。
+      </h2>
+      <p class="lead"
+         data-zh="告别卡顿的第三方外挂与违和的汽配城大屏。贴合原车内饰调性的赛道级仪表设计，跟原车旋钮一样跟手、一样稳。"
+         data-en="Leave laggy aftermarket screens behind. Purpose-built motorsport interfaces designed to match your cockpit—crisp, immediate, and controlled with the factory knob.">
+        告别卡顿的第三方外挂与违和的汽配城大屏。贴合原车内饰调性的赛道级仪表设计，跟原车旋钮一样跟手、一样稳。
+      </p>
+    </div>
+
+    <div class="modules-grid">
+      <article class="mod-card">
+        <div class="mod-top">
+          <div>
+            <h3 class="mod-title" data-zh="F1 赛车仪表" data-en="F1 Race Display">F1 赛车仪表</h3>
+            <p class="mod-sub" data-zh="上车点着火自动全量程迎宾扫表。40 段换挡灯、紫区换挡提醒与 Kickdown 爆闪，更支持实时功率 / 扭矩运动双表与 9 格内容自由定制。" data-en="Auto-sweeps on start. 40-LED shift bar, purple shift alert, Kickdown strobe, live power/torque sport dials, and 9 customizable data slots.">上车点着火自动全量程迎宾扫表。40 段换挡灯、紫区换挡提醒与 Kickdown 爆闪，更支持实时功率 / 扭矩运动双表与 9 格内容自由定制。</p>
+          </div>
+          <span class="mod-pill">RACE</span>
+        </div>
+        <hr class="mod-divider">
+        <div class="chips">
+          <span class="chip" data-zh="实时功率 / 扭矩运动双表" data-en="Live power & torque dials">实时功率 / 扭矩运动双表</span>
+          <span class="chip" data-zh="9 格赛表自由定制" data-en="9 customizable race tiles">9 格赛表自由定制</span>
+          <span class="chip" data-zh="0–红线全区间换挡灯" data-en="Full-range shift lights">0–红线全区间换挡灯</span>
+          <span class="chip" data-zh="Kickdown 全油门爆闪" data-en="Kickdown red strobe">Kickdown 全油门爆闪</span>
+          <span class="chip" data-zh="5 档引擎红线可选" data-en="5 engine redline presets">5 档引擎红线可选</span>
+        </div>
+        <div class="mod-shot">
+          <img src="media/race_power.webp" alt="F1 赛车仪表与实时功率扭矩双表" loading="lazy" width="1280" height="480">
+        </div>
+      </article>
+
+      <article class="mod-card">
+        <div class="mod-top">
+          <div>
+            <h3 class="mod-title" data-zh="专业漂移分析" data-en="Drift Analyser">专业漂移分析</h3>
+            <p class="mod-sub" data-zh="比肩 M 车型专属的漂移助手。实时呈现车身侧滑角、前轮反打指引线与横移距离，无 GPS 信号照样精准，每次起漂自动打星评分。" data-en="M-inspired drift telemetry. Live slip angle, countersteer wheel guide, sideways distance, and instant 5-star drift scoring—even without GPS.">比肩 M 车型专属的漂移助手。实时呈现车身侧滑角、前轮反打指引线与横移距离，无 GPS 信号照样精准，每次起漂自动打星评分。</p>
+          </div>
+          <span class="mod-pill">DRIFT</span>
+        </div>
+        <hr class="mod-divider">
+        <div class="chips">
+          <span class="chip" data-zh="无 GPS 精准解算侧滑角" data-en="GPS-free slip angle">无 GPS 精准解算侧滑角</span>
+          <span class="chip" data-zh="前轮反打可视指引" data-en="Countersteer guide">前轮反打可视指引</span>
+          <span class="chip" data-zh="0–5 星漂移评分" data-en="0–5 star drift score">0–5 星漂移评分</span>
+          <span class="chip" data-zh="场地练习模式" data-en="Track session mode">场地练习模式</span>
+          <span class="chip" data-zh="全程行车数据归档" data-en="Auto session logging">全程行车数据归档</span>
+        </div>
+        <div class="mod-shot">
+          <img src="media/drift_live.webp" alt="专业漂移分析实时画面" loading="lazy" width="1280" height="480">
+        </div>
+      </article>
+
+      <article class="mod-card">
+        <div class="mod-top">
+          <div>
+            <h3 class="mod-title" data-zh="加速性能计时" data-en="Acceleration Timer">加速性能计时</h3>
+            <p class="mod-sub" data-zh="不用再贴手机吸盘或买车涯。0-100、0-400m、60-160 等 16 项成绩一站记录，停稳踩油门才触发，日常超车绝不误计时。" data-en="Skip windshield mounts and extra timers. Track 16 splits from 0–100 to 0–400m and 60–160 with smart launch arming that never false-triggers in traffic.">不用再贴手机吸盘或买车涯。0-100、0-400m、60-160 等 16 项成绩一站记录，停稳踩油门才触发，日常超车绝不误计时。</p>
+          </div>
+          <span class="mod-pill">0-100</span>
+        </div>
+        <hr class="mod-divider">
+        <div class="chips">
+          <span class="chip" data-zh="0-100 / 0-400m 冲刺" data-en="0-100 & 0-400m">0-100 / 0-400m 冲刺</span>
+          <span class="chip" data-zh="60-160 区间测速" data-en="60-160 rolling">60-160 区间测速</span>
+          <span class="chip" data-zh="自动记录坡度与日期" data-en="Auto slope & date">自动记录坡度与日期</span>
+          <span class="chip" data-zh="刷新纪录紫底 PB" data-en="Purple PB badge">刷新纪录紫底 PB</span>
+        </div>
+        <div class="mod-shot">
+          <img src="media/accel_done.webp" alt="0-100 加速性能计时与分段" loading="lazy" width="1280" height="480">
+        </div>
+      </article>
+
+      <article class="mod-card">
+        <div class="mod-top">
+          <div>
+            <h3 class="mod-title" data-zh="自由定制仪表网格" data-en="Custom Live Dashboard">自由定制仪表网格</h3>
+            <p class="mod-sub" data-zh="覆盖 20+ 项原车核心动力与底盘数据，同步支持实时功率 / 扭矩与开机峰值标记。8 格仪表支持车内直接用旋钮自由编排，随心组合。" data-en="20+ live factory powertrain and chassis metrics with real-time power/torque peak markers across an 8-tile grid you can freely customise in-car.">覆盖 20+ 项原车核心动力与底盘数据，同步支持实时功率 / 扭矩与开机峰值标记。8 格仪表支持车内直接用旋钮自由编排，随心组合。</p>
+          </div>
+          <span class="mod-pill">LIVE ×20+</span>
+        </div>
+        <hr class="mod-divider">
+        <div class="chips">
+          <span class="chip" data-zh="实时功率 / 扭矩与峰值" data-en="Live Power / Torque & Peaks">实时功率 / 扭矩与峰值</span>
+          <span class="chip" data-zh="转速 / 油门 / 刹车压力" data-en="RPM / Throttle / Brake">转速 / 油门 / 刹车压力</span>
+          <span class="chip" data-zh="水温 / 油温 / 方向盘转角" data-en="Coolant / Oil / Steering">水温 / 油温 / 方向盘转角</span>
+          <span class="chip" data-zh="四轮速差 / 驾驶模式" data-en="Wheel spread / Drive Mode">四轮速差 / 驾驶模式</span>
+        </div>
+        <div class="mod-shot">
+          <img src="media/debug_engine.webp" alt="自由定制实时动力仪表网格" loading="lazy" width="1280" height="480">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BAND 3: INTERACTIVE PLAYGROUND (DARK CARBON) ==================== -->
+<section id="playground" class="band-dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-zh="在线体验" data-en="INTERACTIVE DEMO">在线体验</div>
+      <h2 class="display display-sec" data-html="1"
+          data-zh="别只看介绍。<mark>亲自拉到红线</mark>。"
+          data-en="Don’t just scroll. <mark>Pull to redline</mark>.">
+        别只看介绍。<mark>亲自拉到红线</mark>。
+      </h2>
+      <p class="lead"
+         data-zh="点一点下方的「紫区换挡」「Kickdown 爆闪」或直接拖满转速，感受实车赛表的声光节奏；也可以切换浏览全套实机画面。"
+         data-en="Hit Purple Alert, Kickdown Strobe, or pull the RPM slider to the limiter—or switch tabs to browse every real screen.">
+        点一点下方的「紫区换挡」「Kickdown 爆闪」或直接拖满转速，感受实车赛表的声光节奏；也可以切换浏览全套实机画面。
+      </p>
+    </div>
+
+    <div class="play-switch">
+      <button id="tabLive" class="play-tab active" type="button" data-zh="实时赛表交互" data-en="Live Shift-Light Demo">实时赛表交互</button>
+      <button id="tabGallery" class="play-tab" type="button" data-zh="全套实机画面 (12)" data-en="Real Screen Gallery (12)">全套实机画面 (12)</button>
+    </div>
+
+    <!-- Pane 1: Live Interactive Shift-Light Demo -->
+    <div id="paneLive">
+      <div class="cic-bezel">
+        <div class="cic-bezel-top">
+          <span class="cic-dots"><i class="on"></i><i></i><i></i></span>
+          <span>REDLINE · RACE DISPLAY DEMO</span>
+          <span>6500 RPM PRESET</span>
+        </div>
+        <div id="liveDash" class="live-dash">
+          <div id="revStrip" class="rev-strip"></div>
+          <div class="rev-ticks">
+            <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span class="purple">6.5</span>
+          </div>
+          <div class="dash-grid">
+            <div class="dash-col">
+              <div class="dash-row2">
+                <div class="d-tile">
+                  <div class="d-lbl"><span>SPEED</span></div>
+                  <div id="dSpeed" class="d-val"><small>KM/H</small>100</div>
+                </div>
+                <div class="d-tile">
+                  <div class="d-lbl"><span>G-FORCE</span><span>MAX 0.94</span></div>
+                  <div class="d-val"><small>G</small>0.68</div>
+                </div>
+              </div>
+              <div id="dThrTile" class="d-tile">
+                <div class="d-bar-row">
+                  <span id="dThrLbl" class="d-bar-lbl">THR</span>
+                  <div class="d-bar-track"><div id="dThrBar" class="d-bar-fill" style="width:76%"></div></div>
+                  <span id="dThrPct" class="d-bar-pct">76%</span>
+                </div>
+                <div class="d-bar-row">
+                  <span class="d-bar-lbl">BRK</span>
+                  <div class="d-bar-track"><div class="d-bar-fill" style="width:0%;background:#ff141e"></div></div>
+                  <span class="d-bar-pct">0%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="dash-col">
+              <div id="dGearBox" class="d-gear">
+                <span class="d-lbl">GEAR</span>
+                <div id="dGear" class="d-gear-num">3</div>
+                <div id="dRpm" class="d-rpm-num">4800</div>
+                <span class="d-lbl">RPM</span>
+              </div>
+            </div>
+
+            <div class="dash-col">
+              <div class="d-tile">
+                <div class="d-lbl"><span>0-100 KM/H</span><span id="dZeroState" style="color:#00d65b">READY</span></div>
+                <div id="dZero100" class="d-val"><small>S</small>5.84</div>
+              </div>
+              <div class="dash-row2">
+                <div class="d-tile">
+                  <div class="d-lbl"><span data-zh="水温" data-en="COOLANT">水温</span></div>
+                  <div class="d-val"><small>°C</small>91</div>
+                </div>
+                <div class="d-tile">
+                  <div class="d-lbl"><span data-zh="油温" data-en="OIL">油温</span></div>
+                  <div class="d-val"><small>°C</small>99</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-controls">
+        <div class="slider-wrap">
+          <div class="slider-top">
+            <span data-zh="模拟转速 RPM（拉入紫区脉冲提示 · 临近红线全屏警示）" data-en="Simulate RPM (purple shift pulse · redline limiter flash)">模拟转速 RPM（拉入紫区脉冲提示 · 临近红线全屏警示）</span>
+            <strong id="rpmValOut">4800 rpm</strong>
+          </div>
+          <input id="rpmSlider" type="range" min="750" max="7000" step="50" value="4800">
+          <div class="slider-top" style="margin-top:4px">
+            <span data-zh="模拟油门开度（全油门地板油触发鲜红爆闪）" data-en="Simulate Throttle (full-throttle Kickdown strobe)">模拟油门开度（全油门地板油触发鲜红爆闪）</span>
+            <strong id="thrValOut">76%</strong>
+          </div>
+          <input id="thrSlider" type="range" min="0" max="100" step="1" value="76">
+        </div>
+        <div class="preset-btns">
+          <button class="p-btn" type="button" data-rpm="800" data-thr="0" data-zh="怠速 READY" data-en="Idle READY">怠速 READY</button>
+          <button class="p-btn active" type="button" data-rpm="4800" data-thr="76" data-zh="加速中" data-en="Pulling">加速中</button>
+          <button class="p-btn" type="button" data-rpm="5700" data-thr="88" data-zh="紫区换挡" data-en="Purple Alert">紫区换挡</button>
+          <button class="p-btn" type="button" data-rpm="6350" data-thr="98" data-zh="Kickdown 爆闪" data-en="Kickdown Strobe">Kickdown 爆闪</button>
+          <button class="p-btn" type="button" data-rpm="6950" data-thr="100" data-zh="红线断油" data-en="Redline Limiter">红线断油</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pane 2: Real Rendered Screenshots Gallery -->
+    <div id="paneGallery" class="hidden">
+      <div class="cic-bezel">
+        <div class="cic-bezel-top">
+          <span class="cic-dots"><i class="on"></i><i></i><i></i></span>
+          <span id="galTitle">Redline · 主菜单（中英一键切换）</span>
+          <span>REAL SCREEN</span>
+        </div>
+        <div class="cic-screen">
+          <img id="galImg" src="media/launcher.webp" alt="Redline 实机界面图集" width="1280" height="480">
+        </div>
+      </div>
+      <div class="gallery-pills">
+        <button class="g-pill active" type="button" data-src="media/launcher.webp" data-meta="Redline · 主菜单（中英一键切换）" data-zh="主菜单" data-en="Menu">主菜单</button>
+        <button class="g-pill" type="button" data-src="media/race_run.webp" data-meta="Race Display · 加速计时运行中" data-zh="赛车仪表" data-en="Race Display">赛车仪表</button>
+        <button class="g-pill" type="button" data-src="media/race_power.webp" data-meta="Race Display · 实时功率 / 扭矩运动双表与峰值游标" data-zh="功率/扭矩表" data-en="Power & Torque">功率/扭矩表</button>
+        <button class="g-pill" type="button" data-src="media/race_edit.webp" data-meta="Race Display · 旋钮逐格自定义 9 格赛表内容" data-zh="9 格自定义" data-en="9-Slot Editor">9 格自定义</button>
+        <button class="g-pill" type="button" data-src="media/race_shift.webp" data-meta="Race Display · 紫区换挡提醒 + 边缘氛围光" data-zh="紫区换挡" data-en="Shift Alert">紫区换挡</button>
+        <button class="g-pill" type="button" data-src="media/race_limiter.webp" data-meta="Race Display · 红线断油警示" data-zh="红线断油" data-en="Limiter">红线断油</button>
+        <button class="g-pill" type="button" data-src="media/drift_live.webp" data-meta="Drift Analyser · 实时侧滑角与反打指引" data-zh="漂移实时" data-en="Drift Live">漂移实时</button>
+        <button class="g-pill" type="button" data-src="media/drift_results.webp" data-meta="Drift Analyser · 本次最佳与漂移评分" data-zh="漂移成绩" data-en="Drift Results">漂移成绩</button>
+        <button class="g-pill" type="button" data-src="media/accel_done.webp" data-meta="Acceleration · 0-100 / 0-400m 分段成绩" data-zh="加速计时" data-en="Acceleration">加速计时</button>
+        <button class="g-pill" type="button" data-src="media/debug_dash.webp" data-meta="Live Data · 可自由定制 4×2 实时仪表网格" data-zh="实时网格" data-en="Live Grid">实时网格</button>
+        <button class="g-pill" type="button" data-src="media/setup_triggers.webp" data-meta="Setup · 运动模式 / 高转全油门自动唤起" data-zh="自动唤起" data-en="Auto-Wake">自动唤起</button>
+        <button class="g-pill" type="button" data-src="media/setup_about.webp" data-meta="Setup · 4 分类个性设置与版本信息" data-zh="系统设置" data-en="Setup">系统设置</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BAND 4: COMPATIBILITY & MULTI-HOST (WARM TITANIUM STONE) ==================== -->
+<section id="compat" class="compat-section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-zh="多车系 · 多主机统一平台" data-en="MULTI-SERIES · MULTI-HEADUNIT PLATFORM">多车系 · 多主机统一平台</div>
+      <h2 class="display display-sec" data-html="1"
+          data-zh="多车系、多主机，<mark>统一赛道体验</mark>。"
+          data-en="Multi-chassis, multi-headunit. <mark>One motorsport core</mark>.">
+        多车系、多主机，<mark>统一赛道体验</mark>。
+      </h2>
+    </div>
+
+    <div class="compat-grid">
+      <div class="poster-card">
+        <div class="plat-tabs" role="tablist" aria-label="支持主机平台">
+          <button class="plat-tab active" type="button" data-plat="cic">
+            <span data-zh="E 系 CIC" data-en="E-Series CIC">E 系 CIC</span>
+            <span class="plat-status live" data-zh="现已开放" data-en="LIVE">现已开放</span>
+          </button>
+          <button class="plat-tab" type="button" data-plat="nbtevo">
+            <span data-zh="F/G 系 NBT EVO" data-en="F/G NBT EVO">F/G 系 NBT EVO</span>
+            <span class="plat-status dev" data-zh="开发中" data-en="IN DEV">开发中</span>
+          </button>
+          <button class="plat-tab" type="button" data-plat="nbt">
+            <span data-zh="F 系 NBT" data-en="F-Series NBT">F 系 NBT</span>
+            <span class="plat-status plan" data-zh="规划中" data-en="PLANNED">规划中</span>
+          </button>
+        </div>
+
+        <!-- Platform 1: E-Series CIC (GA) -->
+        <div class="plat-pane" data-plat="cic">
+          <div>
+            <h3 class="mod-title" data-zh="BMW E 系 CIC-High（已正式交付）" data-en="BMW E-Series CIC-High (Available Now)">BMW E 系 CIC-High（已正式交付）</h3>
+            <p class="mod-sub" data-zh="零拆机、零外挂，通过一根 ENET 线远程无损开通。自动适配全系固件与 8.8″ / 6.5″ 原厂屏幕。" data-en="Zero hardware, zero disassembly. Remote one-cable ENET activation across revisions with automatic 8.8″ / 6.5″ display scaling.">零拆机、零外挂，通过一根 ENET 线远程无损开通。自动适配全系固件与 8.8″ / 6.5″ 原厂屏幕。</p>
+          </div>
+          <div class="chassis-grid">
+            <div class="chassis-pill"><strong>E89</strong><span data-zh="Z4 敞篷跑车" data-en="Z4 Roadster">Z4 敞篷跑车</span></div>
+            <div class="chassis-pill"><strong>E90–E93</strong><span data-zh="3 系 / M3" data-en="3 Series / M3">3 系 / M3</span></div>
+            <div class="chassis-pill"><strong>E84</strong><span data-zh="X1 (大屏导航)" data-en="X1 (Pro Nav)">X1 (大屏导航)</span></div>
+            <div class="chassis-pill"><strong>E81–E88</strong><span data-zh="1 系 / 1M" data-en="1 Series / 1M">1 系 / 1M</span></div>
+            <div class="chassis-pill"><strong>E60–E64</strong><span data-zh="5 系 / 6 系 / M5" data-en="5 / 6 Series / M5">5 系 / 6 系 / M5</span></div>
+            <div class="chassis-pill"><strong>E70 / E71</strong><span data-zh="X5 / X6" data-en="X5 / X6">X5 / X6</span></div>
+          </div>
+          <div>
+            <p class="mod-sub" style="margin-bottom:10px;font-weight:800;color:var(--ink)" data-zh="内置 5 档发动机红线（车内一键匹配你的引擎）" data-en="5 Built-In Engine Redline Presets">内置 5 档发动机红线（车内一键匹配你的引擎）</p>
+            <div class="redline-row">
+              <span class="rl-tag"><b>5000</b> 柴油涡轮</span>
+              <span class="rl-tag"><b>6500</b> N20 / N54 / N55</span>
+              <span class="rl-tag"><b>7000</b> N52 / N53 / V8</span>
+              <span class="rl-tag"><b>7500</b> 高转调校</span>
+              <span class="rl-tag"><b>8400</b> M3 / M5 高转</span>
+            </div>
+          </div>
+          <div class="warn-note" data-zh="温馨提示：E 系当前支持原厂带硬盘的大屏导航主机（CIC-High）；老款无网口 CCC 主机不支持纯软件方案。" data-en="Note: E-Series supports factory HDD-equipped CIC-High head units; legacy non-ENET CCC units cannot run software-only extensions.">
+            温馨提示：E 系当前支持原厂带硬盘的大屏导航主机（CIC-High）；老款无网口 CCC 主机不支持纯软件方案。
+          </div>
+        </div>
+
+        <!-- Platform 2: F/G-Series NBT EVO (In Development) -->
+        <div class="plat-pane hidden" data-plat="nbtevo">
+          <div>
+            <h3 class="mod-title" data-zh="BMW F / G 系 NBT EVO · ID5/ID6（适配开发中）" data-en="BMW F/G-Series NBT EVO · ID5/ID6 (In Development)">BMW F / G 系 NBT EVO · ID5/ID6（适配开发中）</h3>
+            <p class="mod-sub" data-zh="延续纯 ENET 零拆机体验，深度适配 10.25″ 原厂宽屏，解锁更丰富的 F/G 系原车动力与底盘数据。" data-en="Keeping our one-cable zero-teardown ENET delivery while unlocking native 10.25″ widescreen visuals and richer F/G powertrain telemetry.">延续纯 ENET 零拆机体验，深度适配 10.25″ 原厂宽屏，解锁更丰富的 F/G 系原车动力与底盘数据。</p>
+          </div>
+          <div class="chassis-grid">
+            <div class="chassis-pill"><strong>F30–F36</strong><span data-zh="3 系 / 4 系 LCI" data-en="3 / 4 Series LCI">3 系 / 4 系 LCI</span></div>
+            <div class="chassis-pill"><strong>F80–F87</strong><span data-zh="M2 / M3 / M4" data-en="M2 / M3 / M4">M2 / M3 / M4</span></div>
+            <div class="chassis-pill"><strong>F20–F23</strong><span data-zh="1 系 / 2 系" data-en="1 / 2 Series">1 系 / 2 系</span></div>
+            <div class="chassis-pill"><strong>G30 / G01</strong><span data-zh="5 系 / X3 / X4" data-en="5 / X3 / X4">5 系 / X3 / X4</span></div>
+            <div class="chassis-pill"><strong>F15 / F16</strong><span data-zh="X5 / X6 (EVO)" data-en="X5 / X6 (EVO)">X5 / X6 (EVO)</span></div>
+            <div class="chassis-pill"><strong>MINI / J29</strong><span data-zh="MINI F5x / GR Supra" data-en="MINI F5x / GR Supra">MINI F5x / GR Supra</span></div>
+          </div>
+          <div class="chips">
+            <span class="chip" data-zh="1440×540 10.25″ 触控适配" data-en="1440×540 10.25″ touch">1440×540 10.25″ 触控适配</span>
+            <span class="chip" data-zh="免盒子直出涡轮 Boost / 扭矩" data-en="Native Boost & Torque">免盒子直出涡轮 Boost / 扭矩</span>
+            <span class="chip" data-zh="规划：原厂 HUD 运动转速带" data-en="Planned: OEM HUD Shift Bar">规划：原厂 HUD 运动转速带</span>
+            <span class="chip" data-zh="同一根 ENET 远程开通" data-en="Same ENET Remote Setup">同一根 ENET 远程开通</span>
+          </div>
+          <div class="warn-note" data-zh="当前进度：已完成 10.25″ 宽屏界面适配，正推进实车测试。欢迎 F/G 系 EVO 车主闲鱼留言登记首批内测。" data-en="Status: 10.25″ widescreen interface is ready and vehicle testing is underway. Message us on Xianyu to join early beta.">
+            当前进度：已完成 10.25″ 宽屏界面适配，正推进实车测试。欢迎 F/G 系 EVO 车主闲鱼留言登记首批内测。
+          </div>
+        </div>
+
+        <!-- Platform 3: F-Series NBT Classic (Planned) -->
+        <div class="plat-pane hidden" data-plat="nbt">
+          <div>
+            <h3 class="mod-title" data-zh="BMW F 系 NBT Classic · ID4（规划中）" data-en="BMW F-Series NBT Classic · ID4 (Planned)">BMW F 系 NBT Classic · ID4（规划中）</h3>
+            <p class="mod-sub" data-zh="面向 2012–2016 款 F 系原厂 NBT（ID4）主机，共享 Redline 统一核心与零落盘 ENET 远程体系。" data-en="Targeting 2012–2016 F-Series NBT (ID4) head units using the same Redline core and zero-footprint ENET delivery pipeline.">面向 2012–2016 款 F 系原厂 NBT（ID4）主机，共享 Redline 统一核心与零落盘 ENET 远程体系。</p>
+          </div>
+          <div class="chassis-grid">
+            <div class="chassis-pill"><strong>F10 / F11</strong><span data-zh="5 系" data-en="5 Series">5 系</span></div>
+            <div class="chassis-pill"><strong>F30–F36</strong><span data-zh="3 系 / 4 系 (前期)" data-en="3 / 4 Series (Pre-LCI)">3 系 / 4 系 (前期)</span></div>
+            <div class="chassis-pill"><strong>F20 / F22</strong><span data-zh="1 系 / 2 系" data-en="1 / 2 Series">1 系 / 2 系</span></div>
+            <div class="chassis-pill"><strong>F25 / F26</strong><span data-zh="X3 / X4" data-en="X3 / X4">X3 / X4</span></div>
+            <div class="chassis-pill"><strong>F15 / F16</strong><span data-zh="X5 / X6" data-en="X5 / X6">X5 / X6</span></div>
+            <div class="chassis-pill"><strong>F01 / F07</strong><span data-zh="7 系 / 5 系 GT" data-en="7 Series / 5 GT">7 系 / 5 系 GT</span></div>
+          </div>
+          <div class="warn-note" data-zh="开发排期：将在 NBT EVO 正式发布后跟进支持，保留原厂 8.8″ / 6.5″ 全分辨率自适应。" data-en="Roadmap: Scheduled right after NBT EVO GA, with full 8.8″ / 6.5″ adaptive display support.">
+            开发排期：将在 NBT EVO 正式发布后跟进支持，保留原厂 8.8″ / 6.5″ 全分辨率自适应。
+          </div>
+        </div>
+      </div>
+
+      <div class="poster-card">
+        <div>
+          <h3 class="mod-title" data-zh="全分辨率自适应显示" data-en="Adaptive Display Scaling">全分辨率自适应显示</h3>
+          <p class="mod-sub" data-zh="一套引擎自动匹配 10.25″ / 8.8″ / 6.5″ 各代原厂屏幕比例与字号，G 值圆盘始终保持正圆不变形。" data-en="One rendering core automatically adapts typography and geometry across 10.25″, 8.8″, and 6.5″ OEM displays—keeping dials true-round and razor-sharp.">一套引擎自动匹配 10.25″ / 8.8″ / 6.5″ 各代原厂屏幕比例与字号，G 值圆盘始终保持正圆不变形。</p>
+        </div>
+        <div class="res-compare">
+          <div class="res-box">
+            <div class="res-lbl"><span>8.8″ / 10.2″ 宽屏</span><strong>1280 × 480 原生高清</strong></div>
+            <img src="media/launcher.webp" alt="8.8 寸宽屏高清显示" loading="lazy" width="1280" height="480">
+          </div>
+          <div class="res-box">
+            <div class="res-lbl"><span>6.5″ 紧凑屏</span><strong>800 × 480 等比适配</strong></div>
+            <img src="media/race_800.webp" alt="6.5 寸屏等比适配显示" loading="lazy" width="800" height="480">
+          </div>
+          <div class="res-note-bar">
+            <span data-zh="10.25″ NBT EVO 高清宽屏" data-en="10.25″ NBT EVO Widescreen">10.25″ NBT EVO 高清宽屏</span>
+            <strong>1440 × 540 · READY</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BAND 5: SAFETY & EXPERIENCE PROMISES (DARK CARBON) ==================== -->
+<section class="band-dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-zh="安全与品质承诺" data-en="BUILT FOR REAL ROADS">安全与品质承诺</div>
+      <h2 class="display display-sec" data-html="1"
+          data-zh="装在车里的系统，<mark>稳字排第一</mark>。"
+          data-en="Inside a real car, <mark>reliability comes first</mark>.">
+        装在车里的系统，<mark>稳字排第一</mark>。
+      </h2>
+    </div>
+
+    <div class="manifesto-list">
+      <div class="manifesto-row">
+        <h3 class="m-word"><span data-zh="01 · 原厂共生" data-en="01 · OEM COEXISTENCE">01 · 原厂共生</span><strong data-zh="保留全部原车功能" data-en="Everything OEM stays">保留全部原车功能</strong></h3>
+        <p class="m-desc" data-zh="独立叠加运行，不破坏也不替换原厂系统。原车音响、蓝牙电话、导航语音、空调提示与车况报警 100% 正常工作。" data-en="Runs cleanly alongside your factory software—audio, Bluetooth calls, navigation prompts, climate popups, and vehicle warnings stay 100% intact.">独立叠加运行，不破坏也不替换原厂系统。原车音响、蓝牙电话、导航语音、空调提示与车况报警 100% 正常工作。</p>
+      </div>
+      <div class="manifesto-row">
+        <h3 class="m-word"><span data-zh="02 · 安全避让" data-en="02 · DRIVING SAFETY">02 · 安全避让</span><strong data-zh="倒车瞬时让位 · 结束自动恢复" data-en="Instant reverse yield & auto-resume">倒车瞬时让位 · 结束自动恢复</strong></h3>
+        <p class="m-desc" data-zh="挂入倒挡或触发原厂驻车雷达瞬间隐退，完整呈现原厂倒车影像与雷达；退出倒车与雷达画面后自动平滑回到赛表，绝不遮挡任何行车安全画面。" data-en="Shift into Reverse or open factory parking radar and Redline yields instantaneously—then smoothly resumes your dashboard the moment parking ends.">挂入倒挡或触发原厂驻车雷达瞬间隐退，完整呈现原厂倒车影像与雷达；退出倒车与雷达画面后自动平滑回到赛表，绝不遮挡任何行车安全画面。</p>
+      </div>
+      <div class="manifesto-row">
+        <h3 class="m-word"><span data-zh="03 · 智能守护" data-en="03 · FAILSAFE GUARD">03 · 智能守护</span><strong data-zh="异常自动回退原厂" data-en="Auto failsafe recovery">异常自动回退原厂</strong></h3>
+        <p class="m-desc" data-zh="内置开机安全守护机制，极端异常下自动安静退回纯原厂界面启动，杜绝车机反复重启，并且随时支持无痕还原出厂状态。" data-en="Built-in startup protection automatically restores stock boot on any anomaly—no boot loops, and fully reversible back to factory anytime.">内置开机安全守护机制，极端异常下自动安静退回纯原厂界面启动，杜绝车机反复重启，并且随时支持无痕还原出厂状态。</p>
+      </div>
+      <div class="manifesto-row">
+        <h3 class="m-word"><span data-zh="04 · 隐私保护" data-en="04 · ZERO FOOTPRINT">04 · 隐私保护</span><strong data-zh="全程加密 · 电脑零残留" data-en="Encrypted · Zero trace">全程加密 · 电脑零残留</strong></h3>
+        <p class="m-desc" data-zh="远程开通无需共享屏幕、无需安装驱动。专用加密通道仅连接您的车机，绝不访问或修改个人电脑文件，关闭即彻底退出。" data-en="No screen sharing, no messy drivers. Our encrypted bridge connects strictly to your vehicle and leaves zero files behind once closed.">远程开通无需共享屏幕、无需安装驱动。专用加密通道仅连接您的车机，绝不访问或修改个人电脑文件，关闭即彻底退出。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BAND 6: FAQ (WARM PAPER) ==================== -->
+<section id="faq" class="band-paper">
+  <div class="wrap faq-wrap">
+    <div class="eyebrow" data-zh="常见问题" data-en="QUESTIONS">常见问题</div>
+    <h2 class="display display-sec" data-zh="下单前你想知道的" data-en="Questions">下单前你想知道的</h2>
+
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" type="button">
+          <span data-zh="需要拆车或者买额外的盒子吗？" data-en="Do I need to disassemble anything or buy extra hardware?">需要拆车或者买额外的盒子吗？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="不需要拆车，也不需要车上常插任何 OBD 盒子。开通时只要准备一根几十元的普通宝马 ENET 线和一台 Windows 或 Mac 电脑，10 分钟远程搞定后拔线就能直接用。" data-en="Zero disassembly and no permanent dongle. All you need for the 10-minute remote activation is a standard BMW ENET cable and a Windows or Mac laptop.">不需要拆车，也不需要车上常插任何 OBD 盒子。开通时只要准备一根几十元的普通宝马 ENET 线和一台 Windows 或 Mac 电脑，10 分钟远程搞定后拔线就能直接用。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="车上装了 CarPlay 盒子，会有冲突吗？" data-en="Does it work cleanly with a CarPlay box?">车上装了 CarPlay 盒子，会有冲突吗？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="完全兼容，而且专门针对 CarPlay 车主做了按键优化：短按 MENU 正常回宝马主菜单，长按 MENU 切 CarPlay 不会误退赛表，切回原车画面时仪表依然稳稳在屏上。" data-en="Yes—it’s tuned specifically for CarPlay boxes: short-press MENU goes to iDrive, while long-press MENU switches to CarPlay without closing Race Display.">完全兼容，而且专门针对 CarPlay 车主做了按键优化：短按 MENU 正常回宝马主菜单，长按 MENU 切 CarPlay 不会误退赛表，切回原车画面时仪表依然稳稳在屏上。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="需要去修理厂用电脑先刷隐藏吗？" data-en="Do I need a shop to pre-code my car first?">需要去修理厂用电脑先刷隐藏吗？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="不需要。原车配置备份、权限开通以及关闭开机免责提示，全部通过同一根 ENET 线一站式远程完成，无需额外诊断设备，且完整保留您的原车备份随时可还原。" data-en="No shop visit required. Backup, activation, and legal-disclaimer removal are all handled remotely over the same ENET cable with full factory backup saved.">不需要。原车配置备份、权限开通以及关闭开机免责提示，全部通过同一根 ENET 线一站式远程完成，无需额外诊断设备，且完整保留您的原车备份随时可还原。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="支持中文界面吗？以后能自己切回英文吗？" data-en="Does it support both Chinese and English?">支持中文界面吗？以后能自己切回英文吗？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="支持。车机端内置精调高对比度中英双语界面：菜单与说明清晰汉化，同时保留 GEAR / RPM / G-FORCE / 0-100 等地道赛车标识；在车内「系统设置」里随时一键切换中文 / English，重启自动记住。" data-en="Yes. Crisp bilingual UI built right in: menus and guides in Chinese or English while keeping authentic motorsport gauges, switchable anytime in Setup.">支持。车机端内置精调高对比度中英双语界面：菜单与说明清晰汉化，同时保留 GEAR / RPM / G-FORCE / 0-100 等地道赛车标识；在车内「系统设置」里随时一键切换中文 / English，重启自动记住。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="不确定我的车能不能装，怎么确认？" data-en="How do I confirm my car is supported?">不确定我的车能不能装，怎么确认？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="只要插上 ENET 线、车辆通电，打开远程客户端 10 秒内即可自动检测连通状态。正式安装前我们都会先做免费只读体检，确认车机完全兼容后才开始开通。" data-en="Plug in the ENET cable, turn ignition ON, and launch our client—within 10 seconds it checks connectivity. We always run a free read-only check before activating.">只要插上 ENET 线、车辆通电，打开远程客户端 10 秒内即可自动检测连通状态。正式安装前我们都会先做免费只读体检，确认车机完全兼容后才开始开通。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="可以按驾驶习惯自定义开机方式和自动弹屏吗？" data-en="Can I customize auto-launch and driving mode triggers?">可以按驾驶习惯自定义开机方式和自动弹屏吗？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="完全可以。在「系统设置」里可以自由指定开机默认进入赛表、漂移、加速、实时数据或仅手动进入，还支持「仅着车后自启」；平时停留在原厂界面时，也可按需开启切 Sport / Sport+ 运动模式或高转全油门自动弹入对应功能，手动退出绝不反复抢屏。" data-en="Yes. In Setup you can choose any landing module on boot (or manual-only / engine-running-only), and enable automatic pop-up when switching to Sport / Sport+ or hitting high RPM/WOT—manual exits are always respected.">完全可以。在「系统设置」里可以自由指定开机默认进入赛表、漂移、加速、实时数据或仅手动进入，还支持「仅着车后自启」；平时停留在原厂界面时，也可按需开启切 Sport / Sport+ 运动模式或高转全油门自动弹入对应功能，手动退出绝不反复抢屏。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="刷过一阶 / 二阶特调，功率和扭矩表也能准确匹配吗？" data-en="Does the power & torque display adapt to Stage 1 / Stage 2 tunes?">刷过一阶 / 二阶特调，功率和扭矩表也能准确匹配吗？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="完全支持。系统内置全系原厂发动机动力标定库，同时在「系统设置 → 赛表漂移」中支持手动设定您的最大功率与最大扭矩（支持 hp / kW 一键切换），表头量程与峰值游标会自动同步扩展并断电记忆。" data-en="Yes. Alongside built-in factory engine profiles, you can set custom max power and torque figures (with hp / kW toggle) right in Setup—scales and peak markers adapt automatically.">完全支持。系统内置全系原厂发动机动力标定库，同时在「系统设置 → 赛表漂移」中支持手动设定您的最大功率与最大扭矩（支持 hp / kW 一键切换），表头量程与峰值游标会自动同步扩展并断电记忆。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="支持 F 系 / G 系的 NBT 或 NBT EVO 主机吗？老款 CCC 呢？" data-en="Do you support F/G-Series NBT or NBT EVO? What about legacy CCC?">支持 F 系 / G 系的 NBT 或 NBT EVO 主机吗？老款 CCC 呢？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="目前正式开放交付的是 BMW E 系 CIC-High 主机；F / G 系 NBT EVO（ID5/ID6）已全面转入统一多主机架构开发中，将同样支持纯 ENET 零拆机开通与 10.25″ 触控宽屏，随后跟进 F 系 NBT（ID4）。老款 CCC 主机因物理上不含 ENET 以太网口且系统封闭，不支持纯软件方案。" data-en="BMW E-Series CIC-High is available now. F/G-Series NBT EVO (ID5/ID6) is actively under development on the same unified multi-headunit core with one-cable ENET setup and 10.25″ display support, followed by NBT (ID4). Legacy CCC units lack ENET hardware and cannot run software-only extensions.">目前正式开放交付的是 BMW E 系 CIC-High 主机；F / G 系 NBT EVO（ID5/ID6）已全面转入统一多主机架构开发中，将同样支持纯 ENET 零拆机开通与 10.25″ 触控宽屏，随后跟进 F 系 NBT（ID4）。老款 CCC 主机因物理上不含 ENET 以太网口且系统封闭，不支持纯软件方案。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="以后推出新版本怎么升级？每次都要重新插线吗？" data-en="How do future updates work? Do I need the ENET cable every time?">以后推出新版本怎么升级？每次都要重新插线吗？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="不用。从 v1.5.0 起支持手套箱 U 盘自助升级：用配套的电脑制作工具拖入专属升级文件、核对车架号后一键写入空 U 盘，插到副驾驶手套箱 USB 口 3 秒即可自动弹窗升级，保留您的全部个人设置、历史记录与正版授权。" data-en="No. Starting from v1.5.0, routine updates support glovebox USB self-update: drop your vehicle-matched package into our USB maker tool, verify your VIN, plug the drive into the glovebox USB port, and update in seconds while keeping all settings, records, and activation.">不用。从 v1.5.0 起支持手套箱 U 盘自助升级：用配套的电脑制作工具拖入专属升级文件、核对车架号后一键写入空 U 盘，插到副驾驶手套箱 USB 口 3 秒即可自动弹窗升级，保留您的全部个人设置、历史记录与正版授权。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span data-zh="以后卖车或不想用了，能恢复纯原厂吗？" data-en="Can I return the car to 100% stock later?">以后卖车或不想用了，能恢复纯原厂吗？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a" data-zh="可以。随时支持一键临时停用，或彻底卸载并恢复原车出厂配置，不留任何痕迹。" data-en="Absolutely. Disable it anytime or cleanly uninstall and restore your saved factory backup with zero trace left behind.">可以。随时支持一键临时停用，或彻底卸载并恢复原车出厂配置，不留任何痕迹。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BAND 6.5: CHANGELOG (DARK CARBON) ==================== -->
+<section id="changelog" class="band-dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-zh="版本演进 · 持续更新" data-en="RELEASE NOTES">版本演进 · 持续更新</div>
+      <h2 class="display display-sec" data-html="1"
+          data-zh="更新日志。<mark>每一次迭代都更顺手</mark>。"
+          data-en="Changelog. <mark>Sharper every release</mark>.">
+        更新日志。<mark>每一次迭代都更顺手</mark>。
+      </h2>
+      <p class="lead"
+         data-zh="围绕真实车主的驾驶习惯持续打磨，从视觉节奏、触发逻辑到全系车型兼容性不断进化。"
+         data-en="Continuously refined from real-world drives—improving visual punch, smart triggers, and broad vehicle compatibility.">
+        围绕真实车主的驾驶习惯持续打磨，从视觉节奏、触发逻辑到全系车型兼容性不断进化。
+      </p>
+    </div>
+
+    <div class="cl-list">
+      <article class="cl-item latest">
+        <div class="cl-meta">
+          <div class="cl-badges">
+            <span class="cl-ver">v1.5.1</span>
+            <span class="cl-tag">LATEST</span>
+          </div>
+          <span class="cl-date">2026-12-20</span>
+        </div>
+        <div class="cl-body">
+          <h3 data-zh="全球产地与特殊批次车机识别加固 · 正版授权与车内自启同步优化" data-en="Broader Head-Unit Recognition · Activation Reliability &amp; In-Car Auto-Start Polish">全球产地与特殊批次车机识别加固 · 正版授权与车内自启同步优化</h3>
+          <ul class="cl-points">
+            <li data-zh="增强全产地与早期出厂占位批次的车辆识别兼容性：覆盖德系、国产华晨及含特殊出厂记录的车机，确保一车一码正版授权开箱即识别、不误入试用状态。" data-en="Expanded vehicle identity recognition across German, domestic, and early-factory-record head units so per-vehicle permanent activation registers reliably right out of the box.">增强全产地与早期出厂占位批次的车辆识别兼容性：覆盖德系、国产华晨及含特殊出厂记录的车机，确保一车一码正版授权开箱即识别、不误入试用状态。</li>
+            <li data-zh="优化车内「系统设置 → 常规」开机自动打开赛表开关的即时同步体验：车主在车内随时开关开机自启，无需重新连线即可直接生效。" data-en="Refined in-car System Settings → General auto-open sync so toggling boot auto-launch inside the car takes effect immediately without reconnecting a laptop.">优化车内「系统设置 → 常规」开机自动打开赛表开关的即时同步体验：车主在车内随时开关开机自启，无需重新连线即可直接生效。</li>
+            <li data-zh="加固手套箱 U 盘自助升级前的车架号与升级包一致性校验，并支持 v1.5.0 车主通过手套箱 U 盘一键无损直升 v1.5.1。" data-en="Hardened pre-update vehicle and package verification for glovebox USB self-updates; v1.5.0 owners can upgrade directly to v1.5.1 via USB while keeping all settings and records.">加固手套箱 U 盘自助升级前的车架号与升级包一致性校验，并支持 v1.5.0 车主通过手套箱 U 盘一键无损直升 v1.5.1。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-meta">
+          <div class="cl-badges">
+            <span class="cl-ver">v1.5.0</span>
+          </div>
+          <span class="cl-date">2026-12-19</span>
+        </div>
+        <div class="cl-body">
+          <h3 data-zh="手套箱 U 盘自助升级 · 外侧橙色峰值指针与全局最佳成绩" data-en="Glovebox USB Self-Update · Peak-Hold Markers &amp; Unified Best Records">手套箱 U 盘自助升级 · 外侧橙色峰值指针与全局最佳成绩</h3>
+          <ul class="cl-points">
+            <li data-zh="新增手套箱 U 盘自助升级：配备极简 Windows / macOS 一键 U 盘制作工具（支持拖入升级包与车架号自动核对），上车插入副驾驶手套箱 USB 口即可自动检测并完成升级，保留全部设置与记录，升级后自动展示本版本更新内容。" data-en="New Glovebox USB Self-Update: easy Windows &amp; macOS USB maker tool with drag-and-drop package loading and VIN check—plug into the glovebox USB port for automatic detection and seamless updates while keeping all settings and records, followed by an in-car What's New summary.">新增手套箱 U 盘自助升级：配备极简 Windows / macOS 一键 U 盘制作工具（支持拖入升级包与车架号自动核对），上车插入副驾驶手套箱 USB 口即可自动检测并完成升级，保留全部设置与记录，升级后自动展示本版本更新内容。</li>
+            <li data-zh="赛表升级外侧橙色峰值保持箭头：功率 / 扭矩圆弧与数据条新增醒目外侧峰值游标，激烈拉转与冲刺的最高输出一目了然。" data-en="Upgraded Race Display with external orange peak-hold arrows on power/torque arcs and bars so peak output stands out at a glance.">赛表升级外侧橙色峰值保持箭头：功率 / 扭矩圆弧与数据条新增醒目外侧峰值游标，激烈拉转与冲刺的最高输出一目了然。</li>
+            <li data-zh="统一本趟行车统计与历史最佳记录：区分「本次行车」与「历史最佳」展示标签，历史最好成绩跨重启持久保存，主屏卡片一眼看清当前表现与个人纪录。" data-en="Unified session vs. all-time best records: clearly separates current-drive stats from persistent all-time personal bests across launcher previews and detail screens.">统一本趟行车统计与历史最佳记录：区分「本次行车」与「历史最佳」展示标签，历史最好成绩跨重启持久保存，主屏卡片一眼看清当前表现与个人纪录。</li>
+            <li data-zh="漂移评估与加速计时智能互斥防串扰：劈弯滑移时自动屏蔽加速误触发，直线全油门冲刺时避免漂移误计分，双项测试数据更纯净准确。" data-en="Smart mutual exclusion between Drift Analysis and Acceleration Timer: prevents false accel runs during slides and avoids spurious drift scores during straight-line pulls.">漂移评估与加速计时智能互斥防串扰：劈弯滑移时自动屏蔽加速误触发，直线全油门冲刺时避免漂移误计分，双项测试数据更纯净准确。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-meta">
+          <div class="cl-badges">
+            <span class="cl-ver">v1.4.1</span>
+          </div>
+          <span class="cl-date">2026-12-18</span>
+        </div>
+        <div class="cl-body">
+          <h3 data-zh="开机稳定性加固 · 断电时钟容错与老版车机兼容" data-en="Startup Stability Hardening · Power-Loss Clock Resilience &amp; Wider Compatibility">开机稳定性加固 · 断电时钟容错与老版车机兼容</h3>
+          <ul class="cl-points">
+            <li data-zh="优化日常短时唤醒保护机制：大幅缩短启动确认窗口并消除跨天误累加，彻底解决偶发短时解锁、短暂通电后次日菜单自动隐藏的问题。" data-en="Improved startup protection logic: significantly shortened boot confirmation and eliminated cross-day accumulation, preventing accidental menu auto-disable after brief unlocks or short ignition cycles.">优化日常短时唤醒保护机制：大幅缩短启动确认窗口并消除跨天误累加，彻底解决偶发短时解锁、短暂通电后次日菜单自动隐藏的问题。</li>
+            <li data-zh="增强电瓶断电与时间未校准容错：即使车机断电后时间归零或中途校时跳变，自启、仪表计时与授权均保持稳定运行；未校时状态下状态栏与成绩日期自动隐藏无效时间。" data-en="Enhanced battery-disconnect &amp; unset-clock resilience: auto-start, timers, and activation remain fully reliable even if vehicle time resets or jumps after GPS sync, while cleanly hiding unset clock/date labels.">增强电瓶断电与时间未校准容错：即使车机断电后时间归零或中途校时跳变，自启、仪表计时与授权均保持稳定运行；未校时状态下状态栏与成绩日期自动隐藏无效时间。</li>
+            <li data-zh="扩展早期 BMW E 系 CIC 车机固件兼容性：自动适配早期车机交互环境，进一步拓宽老款 E 系车型覆盖范围。" data-en="Expanded early BMW E-series CIC firmware compatibility: automatically adapts to earlier head-unit generations for broader E-series vehicle coverage.">扩展早期 BMW E 系 CIC 车机固件兼容性：自动适配早期车机交互环境，进一步拓宽老款 E 系车型覆盖范围。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-meta">
+          <div class="cl-badges">
+            <span class="cl-ver">v1.4.0</span>
+          </div>
+          <span class="cl-date">2026-12-16</span>
+        </div>
+        <div class="cl-body">
+          <h3 data-zh="实时功率 / 扭矩运动表 · 9 格赛表自由定制" data-en="Live Power & Torque Displays · Customizable 9-Slot Race UI">实时功率 / 扭矩运动表 · 9 格赛表自由定制</h3>
+          <ul class="cl-points">
+            <li data-zh="新增实时功率 / 扭矩运动表：内置全系发动机原厂动力曲线标定库，支持自动匹配车型与一阶 / 二阶自定义最大功率扭矩（hp / kW 一键切换），并配备本次开机峰值橙色游标与高负荷橙区提醒。" data-en="New Live Power & Torque Sport Displays: built-in factory engine curves with automatic vehicle matching, custom Stage 1/2 peak calibration (hp/kW switch), external orange peak markers, and high-load orange zones.">新增实时功率 / 扭矩运动表：内置全系发动机原厂动力曲线标定库，支持自动匹配车型与一阶 / 二阶自定义最大功率扭矩（hp / kW 一键切换），并配备本次开机峰值橙色游标与高负荷橙区提醒。</li>
+            <li data-zh="F1 赛车仪表升级 9 格全自由自定义：保留经典赛道布局，车内按下旋钮即可逐格自由编排 9 个数据卡片（支持功率/扭矩双联圆弧表、单功率表、单扭矩表等），退出自动断电记忆。" data-en="Customizable 9-Slot F1 Race Display: keep the iconic layout while freely picking any metric for each of the 9 tiles—including dual power/torque arcs—right from the iDrive knob with auto-save.">F1 赛车仪表升级 9 格全自由自定义：保留经典赛道布局，车内按下旋钮即可逐格自由编排 9 个数据卡片（支持功率/扭矩双联圆弧表、单功率表、单扭矩表等），退出自动断电记忆。</li>
+            <li data-zh="倒车影像与原厂雷达智能恢复：挂入倒挡或雷达界面开启时瞬间避让零遮挡，雷达界面关闭后自动平滑回到之前的 Redline 赛表，无需手动再次进入。" data-en="Smart Reverse & Parking Radar Auto-Resume: yields instantly when reversing or using factory parking radar, and smoothly returns to your Redline screen once parking finishes.">倒车影像与原厂雷达智能恢复：挂入倒挡或雷达界面开启时瞬间避让零遮挡，雷达界面关闭后自动平滑回到之前的 Redline 赛表，无需手动再次进入。</li>
+            <li data-zh="视觉质感与实时数据同步升级：进赛表全量程迎宾扫表与加粗顺滑圆弧焕新，「实时数据」网格同步新增功率 / 扭矩圆弧与峰值标记。" data-en="Refined visuals & Live Data sync: smoother full-range welcome sweep, thicker sport arcs, and synchronized power/torque gauges inside the Live Data grid.">视觉质感与实时数据同步升级：进赛表全量程迎宾扫表与加粗顺滑圆弧焕新，「实时数据」网格同步新增功率 / 扭矩圆弧与峰值标记。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-meta">
+          <div class="cl-badges">
+            <span class="cl-ver">v1.3.0</span>
+          </div>
+          <span class="cl-date">2026-12-15</span>
+        </div>
+        <div class="cl-body">
+          <h3 data-zh="运动模式自动唤起 & 全项个性设置" data-en="Sport Mode Auto-Wake & Customizable Setup">运动模式自动唤起 & 全项个性设置</h3>
+          <ul class="cl-points">
+            <li data-zh="新增「自动唤起」：按下 Sport / Sport+ 运动模式或高转全油门时，自动切入赛表、漂移或加速页；手动退出不抢屏，挂倒挡自动让位。" data-en="New Auto-Wake triggers: automatically open Race, Drift, or Accel when switching to Sport / Sport+ or hitting high RPM/WOT, while respecting manual exits and reverse gear.">新增「自动唤起」：按下 Sport / Sport+ 运动模式或高转全油门时，自动切入赛表、漂移或加速页；手动退出不抢屏，挂倒挡自动让位。</li>
+            <li data-zh="全新 4 分类「系统设置」：开机默认页、着车自启、红线、换挡灯节奏、漂移灵敏度与录制开关全面可调并断电记忆。" data-en="Redesigned 4-tab Setup: customize landing page, engine-on launch, redline, shift-light timing, drift sensitivity, and logging—all saved automatically.">全新 4 分类「系统设置」：开机默认页、着车自启、红线、换挡灯节奏、漂移灵敏度与录制开关全面可调并断电记忆。</li>
+            <li data-zh="全面优化 8.8″ 与 6.5″ 全屏界面切换与中英双语体验，菜单翻页更顺滑轻快。" data-en="Smoother, snappier screen transitions and bilingual menu scrolling across both 8.8″ and 6.5″ displays.">全面优化 8.8″ 与 6.5″ 全屏界面切换与中英双语体验，菜单翻页更顺滑轻快。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-meta">
+          <div class="cl-badges">
+            <span class="cl-ver">v1.2.0</span>
+          </div>
+          <span class="cl-date">2026-12-14</span>
+        </div>
+        <div class="cl-body">
+          <h3 data-zh="Redline 独立品牌入口 · 一站式 ENET 远程开通" data-en="Native Redline Menu Entry & One-Cable ENET Remote Setup">Redline 独立品牌入口 · 一站式 ENET 远程开通</h3>
+          <ul class="cl-points">
+            <li data-zh="原厂「车辆信息」菜单升级为独立 Redline 入口，强化视觉辨识度；全系固件自动适配并在更多实车底盘完成全通道验证。" data-en="Upgraded OEM Vehicle Info menu entry to dedicated Redline branding, with expanded cross-revision vehicle bus compatibility.">原厂「车辆信息」菜单升级为独立 Redline 入口，强化视觉辨识度；全系固件自动适配并在更多实车底盘完成全通道验证。</li>
+            <li data-zh="全新一站式 ENET 远程开通方案与 Win7–Win11 / macOS 全兼容加密客户端，无需额外诊断电脑即可完成备份、开通与开机免责关闭。" data-en="Unified single-cable ENET remote activation with Win7–Win11 and macOS encrypted clients—full backup and setup with zero extra diagnostic hardware.">全新一站式 ENET 远程开通方案与 Win7–Win11 / macOS 全兼容加密客户端，无需额外诊断电脑即可完成备份、开通与开机免责关闭。</li>
+            <li data-zh="新增一车一码正版授权与关于页状态显示，保障持续更新与一对一售后支持。" data-en="Added per-vehicle genuine license activation and status display in About for ongoing updates and dedicated support.">新增一车一码正版授权与关于页状态显示，保障持续更新与一对一售后支持。</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-meta">
+          <div class="cl-badges">
+            <span class="cl-ver">v1.1.0</span>
+          </div>
+          <span class="cl-date">2026-12-13</span>
+        </div>
+        <div class="cl-body">
+          <h3 data-zh="全套中英双语切换 · F1 赛表、漂移与加速三合一" data-en="Bilingual CN/EN UI & Complete Motorsport Suite">全套中英双语切换 · F1 赛表、漂移与加速三合一</h3>
+          <ul class="cl-points">
+            <li data-zh="新增精调高对比度中英双语界面，车内设置一键切换并跨重启记忆；同时保留原汁原味的赛道英文标识。" data-en="Introduced crisp bilingual CN/EN interface with instant in-car switching while keeping authentic motorsport telemetry labels.">新增精调高对比度中英双语界面，车内设置一键切换并跨重启记忆；同时保留原汁原味的赛道英文标识。</li>
+            <li data-zh="完善 F1 赛车仪表（5 档红线预设 + Kickdown 鲜红爆闪）、无 GPS 侧滑角漂移分析、16 项分段加速计时与 4×2 自由定制实时数据网格。" data-en="Completed F1 Race Display (5 redline presets + Kickdown strobe), GPS-free drift slip analytics, 16-split acceleration timing, and customizable 4×2 live data grids.">完善 F1 赛车仪表（5 档红线预设 + Kickdown 鲜红爆闪）、无 GPS 侧滑角漂移分析、16 项分段加速计时与 4×2 自由定制实时数据网格。</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BAND 6.5: VIN LICENSE CHECK & SELF-SERVICE DOWNLOAD ==================== -->
+<section id="check" class="band-paper check-band">
+  <div class="wrap">
+    <div class="check-head">
+      <div class="eyebrow" data-zh="正版权益查询 · 自助下载" data-en="LICENSE LOOKUP · SELF-SERVICE">正版权益查询 · 自助下载</div>
+      <h2 class="display display-sec" data-html="1"
+          data-zh="输入车架号，<mark>秒查权益</mark>与专属包。"
+          data-en="Enter your VIN. <mark>Verify &amp; download</mark>.">
+        输入车架号，<mark>秒查权益</mark>与专属包。
+      </h2>
+      <p class="lead"
+         data-zh="无需注册账号。输入 7 位或完整 17 位车架号，即可查看爱车已开通的 Redline 永久权益、最新版本并获取本车专属升级文件；持有激活码也可在此一键绑定。"
+         data-en="No account needed. Enter the last 7 or full 17 characters of your BMW VIN to check active lifetime entitlements, download your vehicle-bound update package, or redeem an activation code.">
+        无需注册账号。输入 7 位或完整 17 位车架号，即可查看爱车已开通的 Redline 永久权益、最新版本并获取本车专属升级文件；持有激活码也可在此一键绑定。
+      </p>
+    </div>
+
+    <div class="check-shell">
+      <form id="vinCheckForm" class="check-form" autocomplete="off">
+        <div class="check-input-wrap">
+          <label for="vinInput" class="check-label" data-zh="BMW 车架号（后 7 位或完整 17 位）" data-en="BMW VIN (Last 7 or Full 17 Characters)">BMW 车架号（后 7 位或完整 17 位）</label>
+          <input id="vinInput" class="check-input" type="text" maxlength="20" spellcheck="false"
+                 placeholder="例如：E985335 或 WBALM51090E985335"
+                 data-ph-zh="例如：E985335 或 WBALM51090E985335"
+                 data-ph-en="e.g. E985335 or WBALM51090E985335" required>
+        </div>
+        <button id="vinCheckBtn" class="btn btn-signal check-submit" type="submit"
+                data-zh="查询车辆权益" data-en="Check License">查询车辆权益</button>
+      </form>
+
+      <div id="vinCheckStatus" class="check-status hidden" role="status" aria-live="polite"></div>
+      <div id="vinCheckResult" class="check-result hidden"></div>
+
+      <div class="redeem-box">
+        <div class="redeem-actions" style="justify-content:space-between;">
+          <div>
+            <strong style="font-size:15px;color:var(--ink);" data-zh="已有购买激活码，或想登录车主中心？" data-en="Have an activation code or returning owner?">已有购买激活码，或想登录车主中心？</strong>
+            <div class="redeem-hint" data-zh="前往激活中心验证激活码与邮箱，即可将永久权益绑定到您的车架号与个人邮箱下。" data-en="Verify your activation code and email in the Activation Portal to bind lifetime access to your VIN.">前往激活中心验证激活码与邮箱，即可将永久权益绑定到您的车架号与个人邮箱下。</div>
+          </div>
+          <a id="goActivateLink" class="btn btn-ink" href="activate.html" data-zh="前往激活 / 车主登录 →" data-en="Open Activation Portal →">前往激活 / 车主登录 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BAND 7: 3-STEP REMOTE SETUP + DARK FOOTER ==================== -->
+<section id="remote" class="cta-band">
+  <div class="wrap">
+    <div class="cta-head">
+      <div class="eyebrow" data-zh="远程无损开通" data-en="REMOTE ACTIVATION">远程无损开通</div>
+      <h2 class="display display-cta" data-html="1"
+          data-zh="一根 ENET 线。<mark>三步上车</mark>。"
+          data-en="One ENET cable. <mark>Three steps</mark>.">
+        一根 ENET 线。<mark>三步上车</mark>。
+      </h2>
+      <p class="lead"
+         data-zh="无需安装复杂软件，无需远程控制你的桌面。全程约 10–15 分钟，支持 Windows 与 macOS。"
+         data-en="No messy tools, no remote desktop access. Takes ~10–15 minutes on Windows or macOS.">
+        无需安装复杂软件，无需远程控制你的桌面。全程约 10–15 分钟，支持 Windows 与 macOS。
+      </p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-num">1</span>
+        <h3 data-zh="插线并打开客户端" data-en="Plug In & Launch">插线并打开客户端</h3>
+        <p data-zh="用 ENET 线连接车辆 OBD 口与电脑，车辆通电或怠速运转，双击打开专用远程客户端。" data-en="Connect your laptop to OBD with an ENET cable, turn ignition ON, and open the lightweight remote client.">用 ENET 线连接车辆 OBD 口与电脑，车辆通电或怠速运转，双击打开专用远程客户端。</p>
+        <span class="step-badge">WINDOWS · MACOS</span>
+      </div>
+
+      <div class="step-card">
+        <span class="step-num">2</span>
+        <h3 data-zh="发送 6 位一次性连接码" data-en="Share 6-Digit Code">发送 6 位一次性连接码</h3>
+        <p data-zh="看到页面「服务器已连接」与「车辆已连接」双绿灯亮起，复制 6 位一次性配对码发给我们即可。" data-en="Once both Server and Vehicle lights turn green, copy the one-time 6-digit pairing code and send it over.">看到页面「服务器已连接」与「车辆已连接」双绿灯亮起，复制 6 位一次性配对码发给我们即可。</p>
+        <span class="step-badge" data-zh="全程加密 · 仅连车机" data-en="ENCRYPTED · CAR ONLY">全程加密 · 仅连车机</span>
+      </div>
+
+      <div class="step-card">
+        <span class="step-num">3</span>
+        <h3 data-zh="体检、开通与验机交付" data-en="Verify, Activate & Drive">体检、开通与验机交付</h3>
+        <p data-zh="我们远程完成体检备份、无损开通与开机自启验证；全部搞定后点击退出，电脑零文件残留。" data-en="We handle read-only diagnostics, backup, activation, and verification—click Quit and drive away with zero files left on your laptop.">我们远程完成体检备份、无损开通与开机自启验证；全部搞定后点击退出，电脑零文件残留。</p>
+        <span class="step-badge" data-zh="开机直达 · 随时可还原" data-en="AUTO-BOOT · REVERSIBLE">开机直达 · 随时可还原</span>
+      </div>
+    </div>
+
+    <div id="order" class="order-card">
+      <div>
+        <div class="order-pill" data-zh="闲鱼担保交易 · 拍前免费远程体检" data-en="XIANYU ESCROW · FREE PRE-CHECK">闲鱼担保交易 · 拍前免费远程体检</div>
+        <h3 class="order-title" data-zh="扫码前往闲鱼，一对一远程开通" data-en="Scan to book remote activation on Xianyu">扫码前往闲鱼，一对一远程开通</h3>
+        <p class="order-desc" data-zh="拍前可先免费插线验证您的车型与主机是否完全支持，确认无误再下单开通。支持 Windows 与 macOS，验机满意确认收货。" data-en="Free pre-order compatibility check over ENET before you pay. Supports Windows and macOS with full verification before delivery.">拍前可先免费插线验证您的车型与主机是否完全支持，确认无误再下单开通。支持 Windows 与 macOS，验机满意确认收货。</p>
+        <div class="order-actions">
+          <a class="btn btn-ink" href="https://p.goofish.com/p/Q9HnhyRs" target="_blank" rel="noopener" data-track="order_xianyu_btn" data-zh="打开闲鱼商品页 ↗" data-en="Open Xianyu Listing ↗">打开闲鱼商品页 ↗</a>
+          <div class="url-bar">
+            <a href="https://p.goofish.com/p/Q9HnhyRs" target="_blank" rel="noopener" data-track="order_xianyu_url">https://p.goofish.com/p/Q9HnhyRs</a>
+            <button id="copyOrderUrl" class="copy-btn" type="button" data-url="https://p.goofish.com/p/Q9HnhyRs" data-zh="复制" data-en="Copy">复制</button>
+          </div>
+        </div>
+      </div>
+      <a class="qr-sticker" href="https://p.goofish.com/p/Q9HnhyRs" target="_blank" rel="noopener" data-track="order_xianyu_qr" aria-label="闲鱼商品二维码">
+        <img src="media/xianyu-qr.svg" alt="Redline 闲鱼下单二维码" width="184" height="184" loading="lazy" decoding="async">
+        <div class="qr-cap"><span>闲鱼</span><strong data-zh="扫码立即预约" data-en="Scan to Order">扫码立即预约</strong></div>
+      </a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <i style="background:#00D65B"></i>
+          <i style="background:#DF571F"></i>
+          <i style="background:#A54BFF"></i>
+          <i style="background:#FF141E"></i>
+        </span>
+        <span>REDLINE</span>
+        <span class="brand-ver">v1.5.1</span>
+      </div>
+      <div class="footer-meta">
+        <span data-zh="原厂屏自定义赛车仪表与座舱扩展 · 仅供封闭场地安全测试 · " data-en="Custom OEM Motorsport Telemetry & Cockpit Extensions · Track use only · ">原厂屏自定义赛车仪表与座舱扩展 · 仅供封闭场地安全测试 · </span>
+        <strong>redlineflash.com</strong>
+      </div>
+    </div>
+  </footer>
+</section>
+
+<script src="site.js?v=5"></script>
+</body>
+</html>

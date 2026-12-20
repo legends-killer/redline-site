@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /rl-e/
+
+Sitemap: https://redlineflash.com/sitemap.xml
